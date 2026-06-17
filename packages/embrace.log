@@ -1,0 +1,14 @@
+
+ • Building package embrace
+From https://github.com/cute-jumper/embrace.el
+Updating /mnt/store/melpa/working/embrace/
+Checking out c7e748603151d7d91c237fd2d9cdf56e9f3b1ea8
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/embrace/
+  to /tmp/embrace-sNm1zV/embrace-20231027.419/
+    embrace.el -> embrace.el
+Created embrace-20231027.419.tar containing:
+  embrace-20231027.419/
+  embrace-20231027.419/embrace-pkg.el
+  embrace-20231027.419/embrace.el
+Built embrace in 2.971s, finished at 2026-06-17T02:52:19+0000

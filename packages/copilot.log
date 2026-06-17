@@ -1,0 +1,20 @@
+
+ • Building package copilot
+From https://github.com/copilot-emacs/copilot.el
+Updating /mnt/store/melpa/working/copilot/
+Checking out dae5ddeef43bd25ce502ee347ea5226586ed9bb1
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/copilot/
+  to /tmp/copilot-u193kr/copilot-20260616.656/
+    copilot-balancer.el -> copilot-balancer.el
+    copilot-chat.el -> copilot-chat.el
+    copilot-nes.el -> copilot-nes.el
+    copilot.el -> copilot.el
+Created copilot-20260616.656.tar containing:
+  copilot-20260616.656/
+  copilot-20260616.656/copilot-balancer.el
+  copilot-20260616.656/copilot-chat.el
+  copilot-20260616.656/copilot-nes.el
+  copilot-20260616.656/copilot-pkg.el
+  copilot-20260616.656/copilot.el
+Built copilot in 5.530s, finished at 2026-06-17T02:44:07+0000

@@ -1,0 +1,18 @@
+
+ • Building package shell-maker
+From https://github.com/xenodium/shell-maker
+Updating /mnt/store/melpa/working/shell-maker/
+Checking out 43ee9e1862994cbaa89715d324edb7a424181f22
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/shell-maker/
+  to /tmp/shell-maker-8Nm8Vs/shell-maker-20260609.1823/
+    markdown-overlays-tables.el -> markdown-overlays-tables.el
+    markdown-overlays.el -> markdown-overlays.el
+    shell-maker.el -> shell-maker.el
+Created shell-maker-20260609.1823.tar containing:
+  shell-maker-20260609.1823/
+  shell-maker-20260609.1823/markdown-overlays-tables.el
+  shell-maker-20260609.1823/markdown-overlays.el
+  shell-maker-20260609.1823/shell-maker-pkg.el
+  shell-maker-20260609.1823/shell-maker.el
+Built shell-maker in 3.846s, finished at 2026-06-17T02:17:52+0000

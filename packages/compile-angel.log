@@ -1,0 +1,14 @@
+
+ • Building package compile-angel
+From https://github.com/jamescherti/compile-angel.el
+Updating /mnt/store/melpa/working/compile-angel/
+Checking out a75f4fe69abc0e8b15c739e3d07bc237a974e052
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/compile-angel/
+  to /tmp/compile-angel-A66yWN/compile-angel-20260604.227/
+    compile-angel.el -> compile-angel.el
+Created compile-angel-20260604.227.tar containing:
+  compile-angel-20260604.227/
+  compile-angel-20260604.227/compile-angel-pkg.el
+  compile-angel-20260604.227/compile-angel.el
+Built compile-angel in 2.867s, finished at 2026-06-17T02:43:08+0000

@@ -1,0 +1,16 @@
+
+ • Building package mozc-modeless
+From https://github.com/kiyoka/mozc-modeless-emacs
+Updating /mnt/store/melpa/working/mozc-modeless/
+Checking out b5d246fd8f5ba3051808da82b2148a116b312ae7
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/mozc-modeless/
+  to /tmp/mozc-modeless-BR644F/mozc-modeless-20260423.1309/
+    mozc-modeless-english-words.el -> mozc-modeless-english-words.el
+    mozc-modeless.el -> mozc-modeless.el
+Created mozc-modeless-20260423.1309.tar containing:
+  mozc-modeless-20260423.1309/
+  mozc-modeless-20260423.1309/mozc-modeless-english-words.el
+  mozc-modeless-20260423.1309/mozc-modeless-pkg.el
+  mozc-modeless-20260423.1309/mozc-modeless.el
+Built mozc-modeless in 3.229s, finished at 2026-06-17T01:58:24+0000

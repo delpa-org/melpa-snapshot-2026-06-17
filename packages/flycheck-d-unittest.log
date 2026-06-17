@@ -1,0 +1,14 @@
+
+ • Building package flycheck-d-unittest
+From https://github.com/flycheck/flycheck-d-unittest
+Updating /mnt/store/melpa/working/flycheck-d-unittest/
+Checking out 3e614f23cb4a5566fd7988dbcaaf254af81c7718
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/flycheck-d-unittest/
+  to /tmp/flycheck-d-unittest-OPdN8C/flycheck-d-unittest-20160522.417/
+    flycheck-d-unittest.el -> flycheck-d-unittest.el
+Created flycheck-d-unittest-20160522.417.tar containing:
+  flycheck-d-unittest-20160522.417/
+  flycheck-d-unittest-20160522.417/flycheck-d-unittest-pkg.el
+  flycheck-d-unittest-20160522.417/flycheck-d-unittest.el
+Built flycheck-d-unittest in 2.805s, finished at 2026-06-17T01:35:48+0000

@@ -1,0 +1,19 @@
+
+ • Building package simply-annotate
+From https://github.com/captainflasmr/simply-annotate
+Updating /mnt/store/melpa/working/simply-annotate/
+Checking out fd55a741c88cf22453e95ae20116e0de6ffc9f48
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/simply-annotate/
+  to /tmp/simply-annotate-qsYWLM/simply-annotate-20260531.650/
+    simply-annotate.el -> simply-annotate.el
+  ! docs/simply-annotate.info -> simply-annotate.info
+  ! docs/simply-annotate.texi -> simply-annotate.texi
+Generating simply-annotate.info
+Created simply-annotate-20260531.650.tar containing:
+  simply-annotate-20260531.650/
+  simply-annotate-20260531.650/dir
+  simply-annotate-20260531.650/simply-annotate-pkg.el
+  simply-annotate-20260531.650/simply-annotate.el
+  simply-annotate-20260531.650/simply-annotate.info
+Built simply-annotate in 6.634s, finished at 2026-06-17T02:18:41+0000

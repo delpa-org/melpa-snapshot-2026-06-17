@@ -1,0 +1,18 @@
+
+ • Building package wttrin
+From https://github.com/cjennings/emacs-wttrin
+Updating /mnt/store/melpa/working/wttrin/
+Checking out 541586e3ff0606afcf0581210a62c95f5ee65c71
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/wttrin/
+  to /tmp/wttrin-LuTciK/wttrin-20260505.1506/
+    wttrin-debug.el -> wttrin-debug.el
+    wttrin-geolocation.el -> wttrin-geolocation.el
+    wttrin.el -> wttrin.el
+Created wttrin-20260505.1506.tar containing:
+  wttrin-20260505.1506/
+  wttrin-20260505.1506/wttrin-debug.el
+  wttrin-20260505.1506/wttrin-geolocation.el
+  wttrin-20260505.1506/wttrin-pkg.el
+  wttrin-20260505.1506/wttrin.el
+Built wttrin in 3.381s, finished at 2026-06-17T02:30:12+0000

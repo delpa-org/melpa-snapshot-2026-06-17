@@ -1,0 +1,14 @@
+
+ • Building package dimmer
+From https://github.com/gonewest818/dimmer.el
+Updating /mnt/store/melpa/working/dimmer/
+Checking out 01f0ebca1641a072a6af5bda68db405276787e79
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/dimmer/
+  to /tmp/dimmer-cyzirG/dimmer-20260614.2114/
+    dimmer.el -> dimmer.el
+Created dimmer-20260614.2114.tar containing:
+  dimmer-20260614.2114/
+  dimmer-20260614.2114/dimmer-pkg.el
+  dimmer-20260614.2114/dimmer.el
+Built dimmer in 3.541s, finished at 2026-06-17T02:47:12+0000

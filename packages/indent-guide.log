@@ -1,0 +1,14 @@
+
+ • Building package indent-guide
+From https://github.com/zk-phi/indent-guide
+Updating /mnt/store/melpa/working/indent-guide/
+Checking out ab71cac290505caf6c374cb8594b0b78d5109af1
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/indent-guide/
+  to /tmp/indent-guide-9Ro6BY/indent-guide-20260515.1152/
+    indent-guide.el -> indent-guide.el
+Created indent-guide-20260515.1152.tar containing:
+  indent-guide-20260515.1152/
+  indent-guide-20260515.1152/indent-guide-pkg.el
+  indent-guide-20260515.1152/indent-guide.el
+Built indent-guide in 2.767s, finished at 2026-06-17T01:47:36+0000

@@ -1,0 +1,18 @@
+
+ • Building package with-editor
+From https://github.com/magit/with-editor
+Updating /mnt/store/melpa/working/with-editor/
+Checking out cdf2ac2314042243fae385bb8c2821ec9c3888ae
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/with-editor/
+  to /tmp/with-editor-iT2Tc7/with-editor-20260601.1526/
+  ! lisp/with-editor.el -> with-editor.el
+  ! docs/with-editor.texi -> with-editor.texi
+Generating with-editor.info
+Created with-editor-20260601.1526.tar containing:
+  with-editor-20260601.1526/
+  with-editor-20260601.1526/dir
+  with-editor-20260601.1526/with-editor-pkg.el
+  with-editor-20260601.1526/with-editor.el
+  with-editor-20260601.1526/with-editor.info
+Built with-editor in 4.419s, finished at 2026-06-17T02:29:45+0000

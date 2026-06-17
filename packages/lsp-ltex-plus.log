@@ -1,0 +1,16 @@
+
+ • Building package lsp-ltex-plus
+From https://github.com/ltex-plus/emacs-ltex-plus
+Updating /mnt/store/melpa/working/lsp-ltex-plus/
+Checking out 2dded9da2dbced4624ecad4ab51ee2ee62aa2cad
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/lsp-ltex-plus/
+  to /tmp/lsp-ltex-plus-oxetua/lsp-ltex-plus-20260614.1645/
+    lsp-ltex-plus-bootstrap.el -> lsp-ltex-plus-bootstrap.el
+    lsp-ltex-plus.el -> lsp-ltex-plus.el
+Created lsp-ltex-plus-20260614.1645.tar containing:
+  lsp-ltex-plus-20260614.1645/
+  lsp-ltex-plus-20260614.1645/lsp-ltex-plus-bootstrap.el
+  lsp-ltex-plus-20260614.1645/lsp-ltex-plus-pkg.el
+  lsp-ltex-plus-20260614.1645/lsp-ltex-plus.el
+Built lsp-ltex-plus in 3.671s, finished at 2026-06-17T01:54:18+0000

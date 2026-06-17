@@ -1,0 +1,14 @@
+
+ • Building package electric-ospl
+From https://git.sr.ht/~swflint/electric-ospl-mode
+Updating /mnt/store/melpa/working/electric-ospl/
+Checking out 8599de5864e20831f2a3719f83da6690e0575c56
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/electric-ospl/
+  to /tmp/electric-ospl-kmfH7B/electric-ospl-20260108.1622/
+    electric-ospl.el -> electric-ospl.el
+Created electric-ospl-20260108.1622.tar containing:
+  electric-ospl-20260108.1622/
+  electric-ospl-20260108.1622/electric-ospl-pkg.el
+  electric-ospl-20260108.1622/electric-ospl.el
+Built electric-ospl in 3.500s, finished at 2026-06-17T02:51:13+0000

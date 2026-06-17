@@ -1,0 +1,17 @@
+
+ • Building package orgtbl-aggregate
+From https://github.com/tbanel/orgaggregate
+Updating /mnt/store/melpa/working/orgtbl-aggregate/
+Checking out 1ec19332b30c8f96c8983c538d831b82ea850891
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/orgtbl-aggregate/
+  to /tmp/orgtbl-aggregate-pGNAwf/orgtbl-aggregate-20260616.503/
+    orgtbl-aggregate.el -> orgtbl-aggregate.el
+    orgtbl-aggregate.info -> orgtbl-aggregate.info
+Created orgtbl-aggregate-20260616.503.tar containing:
+  orgtbl-aggregate-20260616.503/
+  orgtbl-aggregate-20260616.503/dir
+  orgtbl-aggregate-20260616.503/orgtbl-aggregate-pkg.el
+  orgtbl-aggregate-20260616.503/orgtbl-aggregate.el
+  orgtbl-aggregate-20260616.503/orgtbl-aggregate.info
+Built orgtbl-aggregate in 3.106s, finished at 2026-06-17T02:06:36+0000

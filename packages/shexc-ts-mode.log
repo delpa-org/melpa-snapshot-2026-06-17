@@ -1,0 +1,14 @@
+
+ • Building package shexc-ts-mode
+From https://github.com/ericprud/shexc-mode-for-emacs
+Updating /mnt/store/melpa/working/shexc-ts-mode/
+Checking out 944e97c158b9daabac31ee39f602c54411cc1f42
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/shexc-ts-mode/
+  to /tmp/shexc-ts-mode-a21QwJ/shexc-ts-mode-20260616.2147/
+    shexc-ts-mode.el -> shexc-ts-mode.el
+Created shexc-ts-mode-20260616.2147.tar containing:
+  shexc-ts-mode-20260616.2147/
+  shexc-ts-mode-20260616.2147/shexc-ts-mode-pkg.el
+  shexc-ts-mode-20260616.2147/shexc-ts-mode.el
+Built shexc-ts-mode in 2.935s, finished at 2026-06-17T02:17:58+0000

@@ -1,0 +1,16 @@
+
+ • Building package ben
+From https://codeberg.org/pastor/ben.el
+Updating /mnt/store/melpa/working/ben/
+Checking out f9b236c990cc3951cca04e869a9d862e0ffc0a47
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/ben/
+  to /tmp/ben-LYg7QY/ben-20260604.1711/
+    ben-list.el -> ben-list.el
+    ben.el -> ben.el
+Created ben-20260604.1711.tar containing:
+  ben-20260604.1711/
+  ben-20260604.1711/ben-list.el
+  ben-20260604.1711/ben-pkg.el
+  ben-20260604.1711/ben.el
+Built ben in 4.037s, finished at 2026-06-17T02:37:12+0000

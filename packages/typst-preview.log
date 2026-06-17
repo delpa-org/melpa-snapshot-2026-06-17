@@ -1,0 +1,14 @@
+
+ • Building package typst-preview
+From https://github.com/havarddj/typst-preview.el
+Updating /mnt/store/melpa/working/typst-preview/
+Checking out 7e89cf105e4fef5e79977a4a790d5b3b18d305f6
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/typst-preview/
+  to /tmp/typst-preview-TKoGZm/typst-preview-20260215.2252/
+    typst-preview.el -> typst-preview.el
+Created typst-preview-20260215.2252.tar containing:
+  typst-preview-20260215.2252/
+  typst-preview-20260215.2252/typst-preview-pkg.el
+  typst-preview-20260215.2252/typst-preview.el
+Built typst-preview in 5.363s, finished at 2026-06-17T02:26:07+0000

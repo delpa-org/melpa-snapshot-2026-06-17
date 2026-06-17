@@ -1,0 +1,14 @@
+
+ • Building package better-defaults
+From https://git.sr.ht/~technomancy/better-defaults
+Updating /mnt/store/melpa/working/better-defaults/
+Checking out b4e566ddd368609c7df711c4f0d9cc345455aa0f
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/better-defaults/
+  to /tmp/better-defaults-Pqqeqr/better-defaults-20251012.2227/
+    better-defaults.el -> better-defaults.el
+Created better-defaults-20251012.2227.tar containing:
+  better-defaults-20251012.2227/
+  better-defaults-20251012.2227/better-defaults-pkg.el
+  better-defaults-20251012.2227/better-defaults.el
+Built better-defaults in 3.903s, finished at 2026-06-17T02:37:18+0000

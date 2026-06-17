@@ -1,0 +1,14 @@
+
+ • Building package erc-matterircd
+From https://github.com/alexmurray/erc-matterircd
+Updating /mnt/store/melpa/working/erc-matterircd/
+Checking out e3a59267c044474f9ca066d36517e9a3d872759c
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/erc-matterircd/
+  to /tmp/erc-matterircd-0AmWE3/erc-matterircd-20210804.504/
+    erc-matterircd.el -> erc-matterircd.el
+Created erc-matterircd-20210804.504.tar containing:
+  erc-matterircd-20210804.504/
+  erc-matterircd-20210804.504/erc-matterircd-pkg.el
+  erc-matterircd-20210804.504/erc-matterircd.el
+Built erc-matterircd in 3.167s, finished at 2026-06-17T02:53:04+0000
